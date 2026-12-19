@@ -1,0 +1,1145 @@
+{
+  "translation": "ESV",
+  "series": [
+    {
+      "id": "A",
+      "title": "Live the New Life",
+      "topics": [
+        {
+          "title": "Christ the Center",
+          "verses": [
+            {
+              "id": "A1",
+              "reference": "2 Corinthians 5:17",
+              "book": "2 Corinthians",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 17,
+                  "text": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come."
+                }
+              ],
+              "text": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
+              "before": "From now on, therefore, we regard no one according to the flesh. Even though we once regarded Christ according to the flesh, we regard him thus no longer.",
+              "after": "All this is from God, who through Christ reconciled us to himself and gave us the ministry of reconciliation;"
+            },
+            {
+              "id": "A2",
+              "reference": "Galatians 2:20",
+              "book": "Galatians",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 20,
+                  "text": "I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me."
+                }
+              ],
+              "text": "I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me.",
+              "before": "For through the law I died to the law, so that I might live to God.",
+              "after": "I do not nullify the grace of God, for if justification were through the law, then Christ died for no purpose."
+            }
+          ]
+        },
+        {
+          "title": "Obedience to Christ",
+          "verses": [
+            {
+              "id": "A3",
+              "reference": "Romans 12:1",
+              "book": "Romans",
+              "chapter": 12,
+              "verses": [
+                {
+                  "verse": 1,
+                  "text": "I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship."
+                }
+              ],
+              "text": "I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.",
+              "before": "",
+              "after": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect."
+            },
+            {
+              "id": "A4",
+              "reference": "John 14:21",
+              "book": "John",
+              "chapter": 14,
+              "verses": [
+                {
+                  "verse": 21,
+                  "text": "Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be loved by my Father, and I will love him and manifest myself to him."
+                }
+              ],
+              "text": "Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be loved by my Father, and I will love him and manifest myself to him.",
+              "before": "In that day you will know that I am in my Father, and you in me, and I in you.",
+              "after": "Judas (not Iscariot) said to him, Lord, how is it that you will manifest yourself to us, and not to the world?"
+            }
+          ]
+        },
+        {
+          "title": "The Word",
+          "verses": [
+            {
+              "id": "A5",
+              "reference": "2 Timothy 3:16",
+              "book": "2 Timothy",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 16,
+                  "text": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness,"
+                }
+              ],
+              "text": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness,",
+              "before": "and how from childhood you have been acquainted with the sacred writings, which are able to make you wise for salvation through faith in Christ Jesus.",
+              "after": "that the man of God may be competent, equipped for every good work."
+            },
+            {
+              "id": "A6",
+              "reference": "Joshua 1:8",
+              "book": "Joshua",
+              "chapter": 1,
+              "verses": [
+                {
+                  "verse": 8,
+                  "text": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it. For then you will make your way prosperous, and then you will have good success."
+                }
+              ],
+              "text": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it. For then you will make your way prosperous, and then you will have good success.",
+              "before": "Only be strong and very courageous, being careful to do according to all the law that Moses my servant commanded you. Do not turn from it to the right hand or to the left, that you may have good success wherever you go.",
+              "after": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go."
+            }
+          ]
+        },
+        {
+          "title": "Prayer",
+          "verses": [
+            {
+              "id": "A7",
+              "reference": "John 15:7",
+              "book": "John",
+              "chapter": 15,
+              "verses": [
+                {
+                  "verse": 7,
+                  "text": "If you abide in me, and my words abide in you, ask whatever you wish, and it will be done for you."
+                }
+              ],
+              "text": "If you abide in me, and my words abide in you, ask whatever you wish, and it will be done for you.",
+              "before": "If anyone does not abide in me he is thrown away like a branch and withers; and the branches are gathered, thrown into the fire, and burned.",
+              "after": "By this my Father is glorified, that you bear much fruit and so prove to be my disciples."
+            },
+            {
+              "id": "A8",
+              "reference": "Philippians 4:6-7",
+              "book": "Philippians",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 6,
+                  "text": "do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God."
+                },
+                {
+                  "verse": 7,
+                  "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+                }
+              ],
+              "text": "do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+              "before": "Let your reasonableness be known to everyone. The Lord is at hand;",
+              "after": "Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable, if there is any excellence, if there is anything worthy of praise, think about these things."
+            }
+          ]
+        },
+        {
+          "title": "Fellowship",
+          "verses": [
+            {
+              "id": "A9",
+              "reference": "Matthew 18:20",
+              "book": "Matthew",
+              "chapter": 18,
+              "verses": [
+                {
+                  "verse": 20,
+                  "text": "For where two or three are gathered in my name, there am I among them."
+                }
+              ],
+              "text": "For where two or three are gathered in my name, there am I among them.",
+              "before": "Again I say to you, if two of you agree on earth about anything they ask, it will be done for them by my Father in heaven.",
+              "after": "Then Peter came up and said to him, Lord, how often will my brother sin against me, and I forgive him? As many as seven times?"
+            },
+            {
+              "id": "A10",
+              "reference": "Hebrews 10:24-25",
+              "book": "Hebrews",
+              "chapter": 10,
+              "verses": [
+                {
+                  "verse": 24,
+                  "text": "And let us consider how to stir up one another to love and good works,"
+                },
+                {
+                  "verse": 25,
+                  "text": "not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."
+                }
+              ],
+              "text": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
+              "before": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful.",
+              "after": "For if we go on sinning deliberately after receiving the knowledge of the truth, there no longer remains a sacrifice for sins,"
+            }
+          ]
+        },
+        {
+          "title": "Witnessing",
+          "verses": [
+            {
+              "id": "A11",
+              "reference": "Matthew 4:19",
+              "book": "Matthew",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 19,
+                  "text": "And he said to them, Follow me, and I will make you fishers of men."
+                }
+              ],
+              "text": "And he said to them, Follow me, and I will make you fishers of men.",
+              "before": "While walking by the Sea of Galilee, he saw two brothers, Simon (who is called Peter) and Andrew his brother, casting a net into the sea, for they were fishermen.",
+              "after": "Immediately they left their nets and followed him."
+            },
+            {
+              "id": "A12",
+              "reference": "Romans 1:16",
+              "book": "Romans",
+              "chapter": 1,
+              "verses": [
+                {
+                  "verse": 16,
+                  "text": "For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek."
+                }
+              ],
+              "text": "For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek.",
+              "before": "So I am eager to preach the gospel to you also who are in Rome.",
+              "after": "For in it the righteousness of God is revealed from faith for faith, as it is written, The righteous shall live by faith."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Proclaim Christ",
+      "topics": [
+        {
+          "title": "All Have Sinned",
+          "verses": [
+            {
+              "id": "B1",
+              "reference": "Romans 3:23",
+              "book": "Romans",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 23,
+                  "text": "for all have sinned and fall short of the glory of God,"
+                }
+              ],
+              "text": "for all have sinned and fall short of the glory of God,",
+              "before": "the righteousness of God through faith in Jesus Christ for all who believe. For there is no distinction:",
+              "after": "and are justified by his grace as a gift, through the redemption that is in Christ Jesus,"
+            },
+            {
+              "id": "B2",
+              "reference": "Isaiah 53:6",
+              "book": "Isaiah",
+              "chapter": 53,
+              "verses": [
+                {
+                  "verse": 6,
+                  "text": "All we like sheep have gone astray; we have turned every one to his own way; and the Lord has laid on him the iniquity of us all."
+                }
+              ],
+              "text": "All we like sheep have gone astray; we have turned every one to his own way; and the Lord has laid on him the iniquity of us all.",
+              "before": "But he was wounded for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his stripes we are healed.",
+              "after": "He was oppressed, and he was afflicted, yet he opened not his mouth; like a lamb that is led to the slaughter, and like a sheep that before its shearers is silent, so he opened not his mouth."
+            }
+          ]
+        },
+        {
+          "title": "Sin's Penalty",
+          "verses": [
+            {
+              "id": "B3",
+              "reference": "Romans 6:23",
+              "book": "Romans",
+              "chapter": 6,
+              "verses": [
+                {
+                  "verse": 23,
+                  "text": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+                }
+              ],
+              "text": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+              "before": "But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life.",
+              "after": ""
+            },
+            {
+              "id": "B4",
+              "reference": "Hebrews 9:27",
+              "book": "Hebrews",
+              "chapter": 9,
+              "verses": [
+                {
+                  "verse": 27,
+                  "text": "And just as it is appointed for man to die once, and after that comes judgment,"
+                }
+              ],
+              "text": "And just as it is appointed for man to die once, and after that comes judgment,",
+              "before": "for then he would have had to suffer repeatedly since the foundation of the world. But as it is, he has appeared once for all at the end of the ages to put away sin by the sacrifice of himself.",
+              "after": "so Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him."
+            }
+          ]
+        },
+        {
+          "title": "Christ Paid the Penalty",
+          "verses": [
+            {
+              "id": "B5",
+              "reference": "Romans 5:8",
+              "book": "Romans",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 8,
+                  "text": "but God shows his love for us in that while we were still sinners, Christ died for us."
+                }
+              ],
+              "text": "but God shows his love for us in that while we were still sinners, Christ died for us.",
+              "before": "For one will scarcely die for a righteous person—though perhaps for a good person one would dare even to die—",
+              "after": "Since, therefore, we have now been justified by his blood, much more shall we be saved by him from the wrath of God."
+            },
+            {
+              "id": "B6",
+              "reference": "1 Peter 3:18",
+              "book": "1 Peter",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 18,
+                  "text": "For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit,"
+                }
+              ],
+              "text": "For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit,",
+              "before": "For it is better to suffer for doing good, if that should be God's will, than for doing evil.",
+              "after": "in which he went and proclaimed to the spirits in prison,"
+            }
+          ]
+        },
+        {
+          "title": "Salvation Is Not by Works",
+          "verses": [
+            {
+              "id": "B7",
+              "reference": "Ephesians 2:8-9",
+              "book": "Ephesians",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 8,
+                  "text": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God,"
+                },
+                {
+                  "verse": 9,
+                  "text": "not a result of works, so that no one may boast."
+                }
+              ],
+              "text": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
+              "before": "so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus.",
+              "after": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them."
+            },
+            {
+              "id": "B8",
+              "reference": "Titus 3:5",
+              "book": "Titus",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 5,
+                  "text": "he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit,"
+                }
+              ],
+              "text": "he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit,",
+              "before": "But when the goodness and loving kindness of God our Savior appeared,",
+              "after": "whom he poured out on us richly through Jesus Christ our Savior,"
+            }
+          ]
+        },
+        {
+          "title": "Must Receive Christ",
+          "verses": [
+            {
+              "id": "B9",
+              "reference": "John 1:12",
+              "book": "John",
+              "chapter": 1,
+              "verses": [
+                {
+                  "verse": 12,
+                  "text": "But to all who did receive him, who believed in his name, he gave the right to become children of God,"
+                }
+              ],
+              "text": "But to all who did receive him, who believed in his name, he gave the right to become children of God,",
+              "before": "He came to his own, and his own people did not receive him.",
+              "after": "who were born, not of blood nor of the will of the flesh nor of the will of man, but of God."
+            },
+            {
+              "id": "B10",
+              "reference": "Revelation 3:20",
+              "book": "Revelation",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 20,
+                  "text": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me."
+                }
+              ],
+              "text": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.",
+              "before": "Those whom I love, I reprove and discipline, so be zealous and repent.",
+              "after": "The one who conquers, I will grant him to sit with me on my throne, as I also conquered and sat down with my Father on his throne."
+            }
+          ]
+        },
+        {
+          "title": "Assurance of Salvation",
+          "verses": [
+            {
+              "id": "B11",
+              "reference": "1 John 5:13",
+              "book": "1 John",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 13,
+                  "text": "I write these things to you who believe in the name of the Son of God that you may know that you have eternal life."
+                }
+              ],
+              "text": "I write these things to you who believe in the name of the Son of God that you may know that you have eternal life.",
+              "before": "Whoever has the Son has life; whoever does not have the Son of God does not have life.",
+              "after": "And this is the confidence that we have toward him, that if we ask anything according to his will he hears us."
+            },
+            {
+              "id": "B12",
+              "reference": "John 5:24",
+              "book": "John",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 24,
+                  "text": "Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life."
+                }
+              ],
+              "text": "Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life.",
+              "before": "that all may honor the Son, just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent him.",
+              "after": "Truly, truly, I say to you, an hour is coming, and is now here, when the dead will hear the voice of the Son of God, and those who hear will live."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Rely on God's Resources",
+      "topics": [
+        {
+          "title": "His Spirit",
+          "verses": [
+            {
+              "id": "C1",
+              "reference": "1 Corinthians 3:16",
+              "book": "1 Corinthians",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 16,
+                  "text": "Do you not know that you are God's temple and that God's Spirit dwells in you?"
+                }
+              ],
+              "text": "Do you not know that you are God's temple and that God's Spirit dwells in you?",
+              "before": "If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire.",
+              "after": "If anyone destroys God's temple, God will destroy him. For God's temple is holy, and you are that temple."
+            },
+            {
+              "id": "C2",
+              "reference": "1 Corinthians 2:12",
+              "book": "1 Corinthians",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 12,
+                  "text": "Now we have received not the spirit of the world, but the Spirit who is from God, that we might understand the things freely given us by God."
+                }
+              ],
+              "text": "Now we have received not the spirit of the world, but the Spirit who is from God, that we might understand the things freely given us by God.",
+              "before": "For who knows a person's thoughts except the spirit of that person, which is in him? So also no one comprehends the thoughts of God except the Spirit of God.",
+              "after": "And we impart this in words not taught by human wisdom but taught by the Spirit, interpreting spiritual truths to those who are spiritual."
+            }
+          ]
+        },
+        {
+          "title": "His Strength",
+          "verses": [
+            {
+              "id": "C3",
+              "reference": "Isaiah 41:10",
+              "book": "Isaiah",
+              "chapter": 41,
+              "verses": [
+                {
+                  "verse": 10,
+                  "text": "fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand."
+                }
+              ],
+              "text": "fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
+              "before": "you whom I took from the ends of the earth, and called from its farthest corners, saying to you, You are my servant, I have chosen you and not cast you off;",
+              "after": "Behold, all who are incensed against you shall be put to shame and confounded; those who strive against you shall be as nothing and shall perish."
+            },
+            {
+              "id": "C4",
+              "reference": "Philippians 4:13",
+              "book": "Philippians",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 13,
+                  "text": "I can do all things through him who strengthens me."
+                }
+              ],
+              "text": "I can do all things through him who strengthens me.",
+              "before": "I know how to be brought low, and I know how to abound. In any and every circumstance, I have learned the secret of facing plenty and hunger, abundance and need.",
+              "after": "Yet it was kind of you to share my trouble."
+            }
+          ]
+        },
+        {
+          "title": "His Faithfulness",
+          "verses": [
+            {
+              "id": "C5",
+              "reference": "Lamentations 3:22-23",
+              "book": "Lamentations",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 22,
+                  "text": "The steadfast love of the Lord never ceases; his mercies never come to an end;"
+                },
+                {
+                  "verse": 23,
+                  "text": "they are new every morning; great is your faithfulness."
+                }
+              ],
+              "text": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
+              "before": "But this I call to mind, and therefore I have hope:",
+              "after": "The Lord is my portion, says my soul, therefore I will hope in him."
+            },
+            {
+              "id": "C6",
+              "reference": "Numbers 23:19",
+              "book": "Numbers",
+              "chapter": 23,
+              "verses": [
+                {
+                  "verse": 19,
+                  "text": "God is not man, that he should lie, or a son of man, that he should change his mind. Has he said, and will he not do it? Or has he spoken, and will he not fulfill it?"
+                }
+              ],
+              "text": "God is not man, that he should lie, or a son of man, that he should change his mind. Has he said, and will he not do it? Or has he spoken, and will he not fulfill it?",
+              "before": "And Balaam took up his discourse and said,Rise, Balak, and hear; give ear to me, O son of Zippor:",
+              "after": "Behold, I received a command to bless: he has blessed, and I cannot revoke it."
+            }
+          ]
+        },
+        {
+          "title": "His Peace",
+          "verses": [
+            {
+              "id": "C7",
+              "reference": "Isaiah 26:3",
+              "book": "Isaiah",
+              "chapter": 26,
+              "verses": [
+                {
+                  "verse": 3,
+                  "text": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you."
+                }
+              ],
+              "text": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you.",
+              "before": "Open the gates, that the righteous nation that keeps faith may enter in.",
+              "after": "Trust in the Lord forever, for the Lord God is an everlasting rock."
+            },
+            {
+              "id": "C8",
+              "reference": "1 Peter 5:7",
+              "book": "1 Peter",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 7,
+                  "text": "casting all your anxieties on him, because he cares for you."
+                }
+              ],
+              "text": "casting all your anxieties on him, because he cares for you.",
+              "before": "Humble yourselves, therefore, under the mighty hand of God so that at the proper time he may exalt you,",
+              "after": "Be sober-minded; be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour."
+            }
+          ]
+        },
+        {
+          "title": "His Provision",
+          "verses": [
+            {
+              "id": "C9",
+              "reference": "Romans 8:32",
+              "book": "Romans",
+              "chapter": 8,
+              "verses": [
+                {
+                  "verse": 32,
+                  "text": "He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?"
+                }
+              ],
+              "text": "He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?",
+              "before": "What then shall we say to these things? If God is for us, who can be against us?",
+              "after": "Who shall bring any charge against God's elect? It is God who justifies."
+            },
+            {
+              "id": "C10",
+              "reference": "Philippians 4:19",
+              "book": "Philippians",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 19,
+                  "text": "And my God will supply every need of yours according to his riches in glory in Christ Jesus."
+                }
+              ],
+              "text": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
+              "before": "I have received full payment, and more. I am well supplied, having received from Epaphroditus the gifts you sent, a fragrant offering, a sacrifice acceptable and pleasing to God.",
+              "after": "To our God and Father be glory forever and ever. Amen."
+            }
+          ]
+        },
+        {
+          "title": "His Help in Temptation",
+          "verses": [
+            {
+              "id": "C11",
+              "reference": "Hebrews 2:18",
+              "book": "Hebrews",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 18,
+                  "text": "For because he himself has suffered when tempted, he is able to help those who are being tempted."
+                }
+              ],
+              "text": "For because he himself has suffered when tempted, he is able to help those who are being tempted.",
+              "before": "Therefore he had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people.",
+              "after": ""
+            },
+            {
+              "id": "C12",
+              "reference": "Psalms 119:9-11",
+              "book": "Psalms",
+              "chapter": 119,
+              "verses": [
+                {
+                  "verse": 9,
+                  "text": "How can a young man keep his way pure? By guarding it according to your word."
+                },
+                {
+                  "verse": 10,
+                  "text": "With my whole heart I seek you; let me not wander from your commandments!"
+                },
+                {
+                  "verse": 11,
+                  "text": "I have stored up your word in my heart, that I might not sin against you."
+                }
+              ],
+              "text": "How can a young man keep his way pure? By guarding it according to your word. With my whole heart I seek you; let me not wander from your commandments! I have stored up your word in my heart, that I might not sin against you.",
+              "before": "I will keep your statutes; do not utterly forsake me!",
+              "after": "Blessed are you, O Lord; teach me your statutes!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Be Christ's Disciple",
+      "topics": [
+        {
+          "title": "Put Christ First",
+          "verses": [
+            {
+              "id": "D1",
+              "reference": "Matthew 6:33",
+              "book": "Matthew",
+              "chapter": 6,
+              "verses": [
+                {
+                  "verse": 33,
+                  "text": "But seek first the kingdom of God and his righteousness, and all these things will be added to you."
+                }
+              ],
+              "text": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
+              "before": "For the Gentiles seek after all these things, and your heavenly Father knows that you need them all.",
+              "after": "Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble."
+            },
+            {
+              "id": "D2",
+              "reference": "Luke 9:23",
+              "book": "Luke",
+              "chapter": 9,
+              "verses": [
+                {
+                  "verse": 23,
+                  "text": "And he said to all, If anyone would come after me, let him deny himself and take up his cross daily and follow me."
+                }
+              ],
+              "text": "And he said to all, If anyone would come after me, let him deny himself and take up his cross daily and follow me.",
+              "before": "saying, The Son of Man must suffer many things and be rejected by the elders and chief priests and scribes, and be killed, and on the third day be raised.",
+              "after": "For whoever would save his life will lose it, but whoever loses his life for my sake will save it."
+            }
+          ]
+        },
+        {
+          "title": "Separate from the World",
+          "verses": [
+            {
+              "id": "D3",
+              "reference": "1 John 2:15-16",
+              "book": "1 John",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 15,
+                  "text": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him."
+                },
+                {
+                  "verse": 16,
+                  "text": "For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world."
+                }
+              ],
+              "text": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world.",
+              "before": "I write to you, fathers, because you know him who is from the beginning. I write to you, young men, because you are strong, and the word of God abides in you, and you have overcome the evil one.",
+              "after": "And the world is passing away along with its desires, but whoever does the will of God abides forever."
+            },
+            {
+              "id": "D4",
+              "reference": "Romans 12:2",
+              "book": "Romans",
+              "chapter": 12,
+              "verses": [
+                {
+                  "verse": 2,
+                  "text": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect."
+                }
+              ],
+              "text": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.",
+              "before": "I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.",
+              "after": "For by the grace given to me I say to everyone among you not to think of himself more highly than he ought to think, but to think with sober judgment, each according to the measure of faith that God has assigned."
+            }
+          ]
+        },
+        {
+          "title": "Be Steadfast",
+          "verses": [
+            {
+              "id": "D5",
+              "reference": "1 Corinthians 15:58",
+              "book": "1 Corinthians",
+              "chapter": 15,
+              "verses": [
+                {
+                  "verse": 58,
+                  "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain."
+                }
+              ],
+              "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain.",
+              "before": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
+              "after": ""
+            },
+            {
+              "id": "D6",
+              "reference": "Hebrews 12:3",
+              "book": "Hebrews",
+              "chapter": 12,
+              "verses": [
+                {
+                  "verse": 3,
+                  "text": "Consider him who endured from sinners such hostility against himself, so that you may not grow weary or fainthearted."
+                }
+              ],
+              "text": "Consider him who endured from sinners such hostility against himself, so that you may not grow weary or fainthearted.",
+              "before": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God.",
+              "after": "In your struggle against sin you have not yet resisted to the point of shedding your blood."
+            }
+          ]
+        },
+        {
+          "title": "Serve Others",
+          "verses": [
+            {
+              "id": "D7",
+              "reference": "Mark 10:45",
+              "book": "Mark",
+              "chapter": 10,
+              "verses": [
+                {
+                  "verse": 45,
+                  "text": "For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many."
+                }
+              ],
+              "text": "For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many.",
+              "before": "and whoever would be first among you must be slave of all.",
+              "after": "And they came to Jericho. And as he was leaving Jericho with his disciples and a great crowd, Bartimaeus, a blind beggar, the son of Timaeus, was sitting by the roadside."
+            },
+            {
+              "id": "D8",
+              "reference": "2 Corinthians 4:5",
+              "book": "2 Corinthians",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 5,
+                  "text": "For what we proclaim is not ourselves, but Jesus Christ as Lord, with ourselves as your servants for Jesus' sake."
+                }
+              ],
+              "text": "For what we proclaim is not ourselves, but Jesus Christ as Lord, with ourselves as your servants for Jesus' sake.",
+              "before": "In their case the god of this world has blinded the minds of the unbelievers, to keep them from seeing the light of the gospel of the glory of Christ, who is the image of God.",
+              "after": "For God, who said, Let light shine out of darkness, has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ."
+            }
+          ]
+        },
+        {
+          "title": "Give Generously",
+          "verses": [
+            {
+              "id": "D9",
+              "reference": "Proverbs 3:9-10",
+              "book": "Proverbs",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 9,
+                  "text": "Honor the Lord with your wealth and with the firstfruits of all your produce;"
+                },
+                {
+                  "verse": 10,
+                  "text": "then your barns will be filled with plenty, and your vats will be bursting with wine."
+                }
+              ],
+              "text": "Honor the Lord with your wealth and with the firstfruits of all your produce; then your barns will be filled with plenty, and your vats will be bursting with wine.",
+              "before": "It will be healing to your flesh and refreshment to your bones.",
+              "after": "My son, do not despise the Lord's discipline or be weary of his reproof,"
+            },
+            {
+              "id": "D10",
+              "reference": "2 Corinthians 9:6-7",
+              "book": "2 Corinthians",
+              "chapter": 9,
+              "verses": [
+                {
+                  "verse": 6,
+                  "text": "The point is this: whoever sows sparingly will also reap sparingly, and whoever sows bountifully will also reap bountifully."
+                },
+                {
+                  "verse": 7,
+                  "text": "Each one must give as he has made up his mind, not reluctantly or under compulsion, for God loves a cheerful giver."
+                }
+              ],
+              "text": "The point is this: whoever sows sparingly will also reap sparingly, and whoever sows bountifully will also reap bountifully. Each one must give as he has made up his mind, not reluctantly or under compulsion, for God loves a cheerful giver.",
+              "before": "So I thought it necessary to urge the brothers to go on ahead to you and arrange in advance for the gift you have promised, so that it may be ready as a willing gift, not as an exaction.",
+              "after": "And God is able to make all grace abound to you, so that having all sufficiency in all things at all times, you may abound in every good work."
+            }
+          ]
+        },
+        {
+          "title": "Develop World Vision",
+          "verses": [
+            {
+              "id": "D11",
+              "reference": "Acts 1:8",
+              "book": "Acts",
+              "chapter": 1,
+              "verses": [
+                {
+                  "verse": 8,
+                  "text": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."
+                }
+              ],
+              "text": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.",
+              "before": "He said to them, It is not for you to know times or seasons that the Father has fixed by his own authority.",
+              "after": "And when he had said these things, as they were looking on, he was lifted up, and a cloud took him out of their sight."
+            },
+            {
+              "id": "D12",
+              "reference": "Matthew 28:19-20",
+              "book": "Matthew",
+              "chapter": 28,
+              "verses": [
+                {
+                  "verse": 19,
+                  "text": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,"
+                },
+                {
+                  "verse": 20,
+                  "text": "teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age."
+                }
+              ],
+              "text": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.",
+              "before": "And Jesus came and said to them, All authority in heaven and on earth has been given to me.",
+              "after": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Grow in Christlikeness",
+      "topics": [
+        {
+          "title": "Love",
+          "verses": [
+            {
+              "id": "E1",
+              "reference": "John 13:34-35",
+              "book": "John",
+              "chapter": 13,
+              "verses": [
+                {
+                  "verse": 34,
+                  "text": "A new commandment I give to you, that you love one another: just as I have loved you, you also are to love one another."
+                },
+                {
+                  "verse": 35,
+                  "text": "By this all people will know that you are my disciples, if you have love for one another."
+                }
+              ],
+              "text": "A new commandment I give to you, that you love one another: just as I have loved you, you also are to love one another. By this all people will know that you are my disciples, if you have love for one another.",
+              "before": "Little children, yet a little while I am with you. You will seek me, and just as I said to the Jews, so now I also say to you, Where I am going you cannot come.",
+              "after": "Simon Peter said to him, Lord, where are you going? Jesus answered him, Where I am going you cannot follow me now, but you will follow afterward."
+            },
+            {
+              "id": "E2",
+              "reference": "1 John 3:18",
+              "book": "1 John",
+              "chapter": 3,
+              "verses": [
+                {
+                  "verse": 18,
+                  "text": "Little children, let us not love in word or talk but in deed and in truth."
+                }
+              ],
+              "text": "Little children, let us not love in word or talk but in deed and in truth.",
+              "before": "But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him?",
+              "after": "By this we shall know that we are of the truth and reassure our heart before him;"
+            }
+          ]
+        },
+        {
+          "title": "Humility",
+          "verses": [
+            {
+              "id": "E3",
+              "reference": "Philippians 2:3-4",
+              "book": "Philippians",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 3,
+                  "text": "Do nothing from rivalry or conceit, but in humility count others more significant than yourselves."
+                },
+                {
+                  "verse": 4,
+                  "text": "Let each of you look not only to his own interests, but also to the interests of others."
+                }
+              ],
+              "text": "Do nothing from rivalry or conceit, but in humility count others more significant than yourselves. Let each of you look not only to his own interests, but also to the interests of others.",
+              "before": "complete my joy by being of the same mind, having the same love, being in full accord and of one mind.",
+              "after": "Have this mind among yourselves, which is yours in Christ Jesus,"
+            },
+            {
+              "id": "E4",
+              "reference": "1 Peter 5:5-6",
+              "book": "1 Peter",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 5,
+                  "text": "Likewise, you who are younger, be subject to the elders. Clothe yourselves, all of you, with humility toward one another, for God opposes the proud but gives grace to the humble."
+                },
+                {
+                  "verse": 6,
+                  "text": "Humble yourselves, therefore, under the mighty hand of God so that at the proper time he may exalt you,"
+                }
+              ],
+              "text": "Likewise, you who are younger, be subject to the elders. Clothe yourselves, all of you, with humility toward one another, for God opposes the proud but gives grace to the humble. Humble yourselves, therefore, under the mighty hand of God so that at the proper time he may exalt you,",
+              "before": "And when the chief Shepherd appears, you will receive the unfading crown of glory.",
+              "after": "casting all your anxieties on him, because he cares for you."
+            }
+          ]
+        },
+        {
+          "title": "Purity",
+          "verses": [
+            {
+              "id": "E5",
+              "reference": "Ephesians 5:3",
+              "book": "Ephesians",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 3,
+                  "text": "But sexual immorality and all impurity or covetousness must not even be named among you, as is proper among saints."
+                }
+              ],
+              "text": "But sexual immorality and all impurity or covetousness must not even be named among you, as is proper among saints.",
+              "before": "And walk in love, as Christ loved us and gave himself up for us, a fragrant offering and sacrifice to God.",
+              "after": "Let there be no filthiness nor foolish talk nor crude joking, which are out of place, but instead let there be thanksgiving."
+            },
+            {
+              "id": "E6",
+              "reference": "1 Peter 2:11",
+              "book": "1 Peter",
+              "chapter": 2,
+              "verses": [
+                {
+                  "verse": 11,
+                  "text": "Beloved, I urge you as sojourners and exiles to abstain from the passions of the flesh, which wage war against your soul."
+                }
+              ],
+              "text": "Beloved, I urge you as sojourners and exiles to abstain from the passions of the flesh, which wage war against your soul.",
+              "before": "Once you were not a people, but now you are God's people; once you had not received mercy, but now you have received mercy.",
+              "after": "Keep your conduct among the Gentiles honorable, so that when they speak against you as evildoers, they may see your good deeds and glorify God on the day of visitation."
+            }
+          ]
+        },
+        {
+          "title": "Honesty",
+          "verses": [
+            {
+              "id": "E7",
+              "reference": "Leviticus 19:11",
+              "book": "Leviticus",
+              "chapter": 19,
+              "verses": [
+                {
+                  "verse": 11,
+                  "text": "You shall not steal; you shall not deal falsely; you shall not lie to one another."
+                }
+              ],
+              "text": "You shall not steal; you shall not deal falsely; you shall not lie to one another.",
+              "before": "And you shall not strip your vineyard bare, neither shall you gather the fallen grapes of your vineyard. You shall leave them for the poor and for the sojourner: I am the Lord your God.",
+              "after": "You shall not swear by my name falsely, and so profane the name of your God: I am the Lord."
+            },
+            {
+              "id": "E8",
+              "reference": "Acts 24:16",
+              "book": "Acts",
+              "chapter": 24,
+              "verses": [
+                {
+                  "verse": 16,
+                  "text": "So I always take pains to have a clear conscience toward both God and man."
+                }
+              ],
+              "text": "So I always take pains to have a clear conscience toward both God and man.",
+              "before": "having a hope in God, which these men themselves accept, that there will be a resurrection of both the just and the unjust.",
+              "after": "Now after several years I came to bring alms to my nation and to present offerings."
+            }
+          ]
+        },
+        {
+          "title": "Faith",
+          "verses": [
+            {
+              "id": "E9",
+              "reference": "Hebrews 11:6",
+              "book": "Hebrews",
+              "chapter": 11,
+              "verses": [
+                {
+                  "verse": 6,
+                  "text": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him."
+                }
+              ],
+              "text": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him.",
+              "before": "By faith Enoch was taken up so that he should not see death, and he was not found, because God had taken him. Now before he was taken he was commended as having pleased God.",
+              "after": "By faith Noah, being warned by God concerning events as yet unseen, in reverent fear constructed an ark for the saving of his household. By this he condemned the world and became an heir of the righteousness that comes by faith."
+            },
+            {
+              "id": "E10",
+              "reference": "Romans 4:20-21",
+              "book": "Romans",
+              "chapter": 4,
+              "verses": [
+                {
+                  "verse": 20,
+                  "text": "No distrust made him waver concerning the promise of God, but he grew strong in his faith as he gave glory to God,"
+                },
+                {
+                  "verse": 21,
+                  "text": "fully convinced that God was able to do what he had promised."
+                }
+              ],
+              "text": "No distrust made him waver concerning the promise of God, but he grew strong in his faith as he gave glory to God, fully convinced that God was able to do what he had promised.",
+              "before": "He did not weaken in faith when he considered his own body, which was as good as dead (since he was about a hundred years old), or when he considered the barrenness of Sarah's womb.",
+              "after": "That is why his faith was counted to him as righteousness."
+            }
+          ]
+        },
+        {
+          "title": "Good Works",
+          "verses": [
+            {
+              "id": "E11",
+              "reference": "Galatians 6:9-10",
+              "book": "Galatians",
+              "chapter": 6,
+              "verses": [
+                {
+                  "verse": 9,
+                  "text": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up."
+                },
+                {
+                  "verse": 10,
+                  "text": "So then, as we have opportunity, let us do good to everyone, and especially to those who are of the household of faith."
+                }
+              ],
+              "text": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up. So then, as we have opportunity, let us do good to everyone, and especially to those who are of the household of faith.",
+              "before": "For the one who sows to his own flesh will from the flesh reap corruption, but the one who sows to the Spirit will from the Spirit reap eternal life.",
+              "after": "See with what large letters I am writing to you with my own hand."
+            },
+            {
+              "id": "E12",
+              "reference": "Matthew 5:16",
+              "book": "Matthew",
+              "chapter": 5,
+              "verses": [
+                {
+                  "verse": 16,
+                  "text": "In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven."
+                }
+              ],
+              "text": "In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven.",
+              "before": "Nor do people light a lamp and put it under a basket, but on a stand, and it gives light to all in the house.",
+              "after": "Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
