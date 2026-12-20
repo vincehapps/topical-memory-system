@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Topical Memory System logo">
+  <title>Topical Memory System</title>
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#F7F2E7"/>
+
+  <!-- Book pages -->
+  <rect x="118" y="178" width="124" height="204" rx="10" fill="#FCF9F1" stroke="#DED3BC" stroke-width="2"/>
+  <rect x="270" y="178" width="124" height="204" rx="10" fill="#FCF9F1" stroke="#DED3BC" stroke-width="2"/>
+
+  <!-- Spine -->
+  <rect x="238" y="178" width="36" height="204" rx="6" fill="#1F4E4A"/>
+
+  <!-- Page lines (left) -->
+  <line x1="140" y1="210" x2="224" y2="210" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="232" x2="224" y2="232" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="254" x2="200" y2="254" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Page lines (right) -->
+  <line x1="288" y1="210" x2="372" y2="210" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="288" y1="232" x2="372" y2="232" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="288" y1="254" x2="348" y2="254" stroke="#DED3BC" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Bookmark ribbon -->
+  <polygon points="248,178 264,178 264,268 256,256 248,268" fill="#1F4E4A"/>
+
+  <!-- Gold sparkle -->
+  <path d="M256,108 L264,132 L288,140 L264,148 L256,172 L248,148 L224,140 L248,132 Z" fill="#B5822E"/>
+</svg>

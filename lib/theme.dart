@@ -1,65 +1,100 @@
 import 'package:flutter/material.dart';
 
 class TmsColors {
-  static const paper = Color(0xFFF7F2E7);
-  static const paperDeep = Color(0xFFEFE6D3);
-  static const ink = Color(0xFF26221B);
-  static const inkSoft = Color(0xFF5C5445);
-  static const teal = Color(0xFF1F4E4A);
-  static const tealSoft = Color(0xFFE1ECE9);
-  static const gold = Color(0xFFB5822E);
-  static const goldSoft = Color(0xFFF4E7CC);
-  static const clay = Color(0xFF9C4A32);
-  static const green = Color(0xFF3E6B45);
-  static const line = Color(0xFFDED3BC);
+  // Notion canvas / surface
+  static const paper = Color(0xFFF6F5F4); // canvas-soft
+  static const paperDeep = Color(0xFFEDECEA); // deeper off-white
+  static const surface = Color(0xFFFFFFFF);
+  // Text
+  static const ink = Color(0xFF000000);
+  static const inkSoft = Color(0xFF31302E); // ink-secondary
+  static const inkMuted = Color(0xFF615D59); // stone
+  static const inkFaint = Color(0xFFA39E98); // ash
+  // Structural accent (the single blue)
+  static const teal = Color(0xFF0075DE); // primary
+  static const tealSoft = Color(0xFFDDEBF7); // light blue tint
+  // Decorative sticker accents
+  static const gold = Color(0xFFDD5B00); // sticker orange
+  static const goldSoft = Color(0xFFFCE8D8);
+  static const clay = Color(0xFF793400); // deep orange
+  static const green = Color(0xFF1AAE39); // sticker green
+  static const purple = Color(0xFFD6B6F6); // sticker purple
+  static const pink = Color(0xFFFF64C8); // sticker pink
+  static const tealAccent = Color(0xFF2A9D99); // sticker teal
+  // Borders
+  static const line = Color(0xFFE6E6E6); // hairline
+  static const hairline = Color(0xFFE6E6E6);
+  static const primaryActive = Color(0xFF005BAB);
+  static const secondary = Color(0xFF213183); // deep indigo hero
+  static const onPrimary = Color(0xFFFFFFFF);
 }
 
 ThemeData buildTheme() {
   final scheme = ColorScheme.fromSeed(
     seedColor: TmsColors.teal,
     brightness: Brightness.light,
-    surface: TmsColors.paper,
+    surface: TmsColors.surface,
     primary: TmsColors.teal,
     secondary: TmsColors.gold,
   ).copyWith(
-    surface: TmsColors.paper,
+    surface: TmsColors.surface,
     onSurface: TmsColors.ink,
     outline: TmsColors.line,
     outlineVariant: TmsColors.line,
-    surfaceContainerLowest: Colors.white,
-    surfaceContainerLow: const Color(0xFFFCF9F1),
+    surfaceContainerLowest: TmsColors.surface,
+    surfaceContainerLow: TmsColors.paper,
     surfaceContainer: TmsColors.paperDeep,
-    surfaceContainerHigh: const Color(0xFFE8DDC6),
+    surfaceContainerHigh: TmsColors.paperDeep,
     primaryContainer: TmsColors.tealSoft,
     onPrimaryContainer: TmsColors.teal,
     secondaryContainer: TmsColors.goldSoft,
-    onSecondaryContainer: const Color(0xFF5B4113),
+    onSecondaryContainer: TmsColors.clay,
   );
 
-  const serif = 'serif';
   final base = ThemeData(
     useMaterial3: true,
     colorScheme: scheme,
     scaffoldBackgroundColor: TmsColors.paper,
+    fontFamily: null,
   );
 
   return base.copyWith(
     textTheme: base.textTheme.copyWith(
-      headlineMedium: base.textTheme.headlineMedium?.copyWith(
-        fontFamily: serif,
+      displayLarge: base.textTheme.displayLarge?.copyWith(
         fontWeight: FontWeight.w700,
         color: TmsColors.ink,
-        letterSpacing: -0.3,
+        letterSpacing: -2.125,
+        height: 1.0,
+      ),
+      displayMedium: base.textTheme.displayMedium?.copyWith(
+        fontWeight: FontWeight.w700,
+        color: TmsColors.ink,
+        letterSpacing: -1.875,
+        height: 1.04,
+      ),
+      headlineLarge: base.textTheme.headlineLarge?.copyWith(
+        fontWeight: FontWeight.w700,
+        color: TmsColors.ink,
+        letterSpacing: -1.0,
+        height: 1.1,
+      ),
+      headlineMedium: base.textTheme.headlineMedium?.copyWith(
+        fontWeight: FontWeight.w700,
+        color: TmsColors.ink,
+        letterSpacing: -0.625,
+        height: 1.23,
       ),
       headlineSmall: base.textTheme.headlineSmall?.copyWith(
-        fontFamily: serif,
         fontWeight: FontWeight.w700,
         color: TmsColors.ink,
+        letterSpacing: -0.25,
+        height: 1.27,
       ),
       titleLarge: base.textTheme.titleLarge?.copyWith(
-        fontFamily: serif,
-        fontWeight: FontWeight.w700,
+        fontWeight: FontWeight.w600,
         color: TmsColors.ink,
+        letterSpacing: -0.125,
+        height: 1.4,
       ),
       titleMedium: base.textTheme.titleMedium?.copyWith(
         fontWeight: FontWeight.w600,
@@ -67,32 +102,44 @@ ThemeData buildTheme() {
       ),
       bodyLarge: base.textTheme.bodyLarge?.copyWith(
         color: TmsColors.ink,
-        height: 1.45,
+        height: 1.5,
+        fontWeight: FontWeight.w400,
       ),
       bodyMedium: base.textTheme.bodyMedium?.copyWith(
         color: TmsColors.inkSoft,
-        height: 1.4,
+        height: 1.33,
+        fontWeight: FontWeight.w400,
+      ),
+      bodySmall: base.textTheme.bodySmall?.copyWith(
+        color: TmsColors.inkMuted,
+        height: 1.43,
       ),
       labelLarge: base.textTheme.labelLarge?.copyWith(
+        fontWeight: FontWeight.w500,
+        color: TmsColors.ink,
+        letterSpacing: 0,
+      ),
+      labelSmall: base.textTheme.labelSmall?.copyWith(
         fontWeight: FontWeight.w600,
-        letterSpacing: 0.2,
+        color: TmsColors.inkMuted,
+        letterSpacing: 0.125,
       ),
     ),
     appBarTheme: const AppBarTheme(
-      backgroundColor: TmsColors.paper,
+      backgroundColor: TmsColors.surface,
       foregroundColor: TmsColors.ink,
       elevation: 0,
       scrolledUnderElevation: 0,
       centerTitle: false,
       titleTextStyle: TextStyle(
-        fontFamily: serif,
         fontSize: 20,
-        fontWeight: FontWeight.w700,
+        fontWeight: FontWeight.w600,
         color: TmsColors.ink,
+        letterSpacing: -0.125,
       ),
     ),
     navigationBarTheme: NavigationBarThemeData(
-      backgroundColor: const Color(0xFFFCF9F1),
+      backgroundColor: TmsColors.surface,
       indicatorColor: TmsColors.tealSoft,
       elevation: 0,
       height: 68,
@@ -100,54 +147,55 @@ ThemeData buildTheme() {
         (states) => TextStyle(
           fontSize: 12,
           fontWeight: states.contains(WidgetState.selected)
-              ? FontWeight.w700
+              ? FontWeight.w600
               : FontWeight.w500,
           color: states.contains(WidgetState.selected)
               ? TmsColors.teal
-              : TmsColors.inkSoft,
+              : TmsColors.inkMuted,
         ),
       ),
     ),
     cardTheme: CardThemeData(
-      color: const Color(0xFFFCF9F1),
+      color: TmsColors.surface,
       elevation: 0,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(12),
         side: const BorderSide(color: TmsColors.line),
       ),
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         backgroundColor: TmsColors.teal,
-        foregroundColor: Colors.white,
-        minimumSize: const Size(0, 50),
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-        textStyle: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
+        foregroundColor: TmsColors.onPrimary,
+        minimumSize: const Size(0, 44),
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(9999)),
+        textStyle: const TextStyle(fontWeight: FontWeight.w500, fontSize: 16),
       ),
     ),
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
-        foregroundColor: TmsColors.teal,
-        side: const BorderSide(color: TmsColors.teal),
-        minimumSize: const Size(0, 46),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-        textStyle: const TextStyle(fontWeight: FontWeight.w600, fontSize: 14),
+        foregroundColor: TmsColors.ink,
+        backgroundColor: TmsColors.surface,
+        side: const BorderSide(color: TmsColors.line),
+        minimumSize: const Size(0, 44),
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(9999)),
+        textStyle: const TextStyle(fontWeight: FontWeight.w500, fontSize: 16),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(foregroundColor: TmsColors.teal),
     ),
     chipTheme: base.chipTheme.copyWith(
-      backgroundColor: const Color(0xFFFCF9F1),
+      backgroundColor: TmsColors.surface,
       selectedColor: TmsColors.tealSoft,
       side: const BorderSide(color: TmsColors.line),
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(9999)),
       labelStyle: const TextStyle(
         color: TmsColors.ink,
-        fontWeight: FontWeight.w600,
+        fontWeight: FontWeight.w500,
         fontSize: 13,
       ),
       checkmarkColor: TmsColors.teal,
@@ -164,6 +212,23 @@ ThemeData buildTheme() {
       linearTrackColor: TmsColors.paperDeep,
       circularTrackColor: TmsColors.paperDeep,
     ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: TmsColors.surface,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+      border: const OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(4)),
+        borderSide: BorderSide(color: Color(0xFFDDDDDD)),
+      ),
+      enabledBorder: const OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(4)),
+        borderSide: BorderSide(color: Color(0xFFDDDDDD)),
+      ),
+      focusedBorder: const OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(4)),
+        borderSide: BorderSide(color: TmsColors.teal),
+      ),
+    ),
   );
 }
 
@@ -179,10 +244,10 @@ class SectionLabel extends StatelessWidget {
     return Text(
       text.toUpperCase(),
       style: TextStyle(
-        fontSize: 11,
-        fontWeight: FontWeight.w800,
-        letterSpacing: 1.2,
-        color: color ?? TmsColors.gold,
+        fontSize: 12,
+        fontWeight: FontWeight.w600,
+        letterSpacing: 0.125,
+        color: color ?? TmsColors.inkMuted,
       ),
     );
   }
@@ -209,7 +274,7 @@ class Pill extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
         color: background,
-        borderRadius: BorderRadius.circular(999),
+        borderRadius: BorderRadius.circular(9999),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -222,7 +287,7 @@ class Pill extends StatelessWidget {
             text,
             style: TextStyle(
               fontSize: 12,
-              fontWeight: FontWeight.w700,
+              fontWeight: FontWeight.w600,
               color: foreground,
             ),
           ),
