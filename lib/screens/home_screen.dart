@@ -272,6 +272,7 @@ class _HeroCard extends StatelessWidget {
               Expanded(
                 child: OutlinedButton.icon(
                   style: OutlinedButton.styleFrom(
+                    backgroundColor: Colors.transparent,
                     foregroundColor: TmsColors.onPrimary,
                     side: const BorderSide(color: TmsColors.onPrimary),
                   ),
