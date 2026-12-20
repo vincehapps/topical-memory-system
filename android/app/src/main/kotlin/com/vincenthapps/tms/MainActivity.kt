@@ -1,4 +1,4 @@
-package com.tms.topical_memory_system
+package com.vincenthapps.tms
 
 import io.flutter.embedding.android.FlutterActivity
 
