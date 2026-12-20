@@ -81,7 +81,7 @@ class _ReciteScreenState extends State<ReciteScreen> {
                   decoration: InputDecoration(
                     labelText: 'Passage',
                     filled: true,
-                    fillColor: const Color(0xFFFCF9F1),
+                    fillColor: TmsColors.surface,
                     contentPadding:
                         const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
                     border: OutlineInputBorder(
@@ -285,7 +285,7 @@ class _ReciteTile extends StatelessWidget {
                   Pill(
                     stageName,
                     background: level == 3
-                        ? const Color(0xFFDCEADF)
+                        ? TmsColors.greenSoft
                         : TmsColors.paperDeep,
                     foreground: level == 3
                         ? TmsColors.green

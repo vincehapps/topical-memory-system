@@ -69,7 +69,7 @@ class LearnTab extends StatelessWidget {
     showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
-      backgroundColor: const Color(0xFFFCF9F1),
+      backgroundColor: TmsColors.surface,
       builder: (_) => Padding(
         padding: const EdgeInsets.fromLTRB(22, 0, 22, 28),
         child: Column(
@@ -188,7 +188,7 @@ class _HeroCard extends StatelessWidget {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         gradient: const LinearGradient(
-          colors: [Color(0xFF234E4A), Color(0xFF173A37)],
+          colors: [TmsColors.secondary, TmsColors.secondary],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -204,7 +204,7 @@ class _HeroCard extends StatelessWidget {
               fontSize: 26,
               fontWeight: FontWeight.w700,
               height: 1.15,
-              color: Color(0xFFF7F2E7),
+              color: TmsColors.onPrimary,
             ),
           ),
           const SizedBox(height: 8),
@@ -212,7 +212,7 @@ class _HeroCard extends StatelessWidget {
             '${appData.allVerses.length} key verses, 30 topics, 5 series. Learn verse and reference together.',
             style: const TextStyle(
               fontSize: 13.5,
-              color: Color(0xFFD8E5E1),
+              color: TmsColors.onPrimary,
               height: 1.4,
             ),
           ),
@@ -226,7 +226,7 @@ class _HeroCard extends StatelessWidget {
                   fontFamily: 'serif',
                   fontSize: 30,
                   fontWeight: FontWeight.w700,
-                  color: Color(0xFFF2C879),
+                  color: TmsColors.gold,
                 ),
               ),
               const SizedBox(width: 8),
@@ -236,7 +236,7 @@ class _HeroCard extends StatelessWidget {
                   '$mastered of $total mastered · $started started',
                   style: const TextStyle(
                     fontSize: 12.5,
-                    color: Color(0xFFD8E5E1),
+                    color: TmsColors.onPrimary,
                     fontWeight: FontWeight.w600,
                   ),
                 ),
@@ -249,8 +249,9 @@ class _HeroCard extends StatelessWidget {
             child: LinearProgressIndicator(
               value: mastered / total,
               minHeight: 7,
-              backgroundColor: const Color(0xFF2F5B57),
-              color: const Color(0xFFF2C879),
+              backgroundColor: TmsColors.onPrimary,
+
+              color: TmsColors.gold,
             ),
           ),
           const SizedBox(height: 18),
@@ -259,7 +260,7 @@ class _HeroCard extends StatelessWidget {
               Expanded(
                 child: FilledButton.icon(
                   style: FilledButton.styleFrom(
-                    backgroundColor: const Color(0xFFF7F2E7),
+                    backgroundColor: TmsColors.onPrimary,
                     foregroundColor: TmsColors.teal,
                   ),
                   onPressed: onReview,
@@ -271,8 +272,8 @@ class _HeroCard extends StatelessWidget {
               Expanded(
                 child: OutlinedButton.icon(
                   style: OutlinedButton.styleFrom(
-                    foregroundColor: const Color(0xFFF7F2E7),
-                    side: const BorderSide(color: Color(0xFF8AA9A5)),
+                    foregroundColor: TmsColors.onPrimary,
+                    side: const BorderSide(color: TmsColors.onPrimary),
                   ),
                   onPressed: onRecite,
                   icon: const Icon(Icons.record_voice_over_rounded, size: 18),

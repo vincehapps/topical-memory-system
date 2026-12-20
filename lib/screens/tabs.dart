@@ -90,7 +90,7 @@ class _ReviewTabState extends State<ReviewTab> {
               Container(
                 padding: const EdgeInsets.all(18),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFFCF9F1),
+                  color: TmsColors.surface,
                   borderRadius: BorderRadius.circular(18),
                   border: Border.all(color: TmsColors.line),
                 ),
@@ -356,7 +356,7 @@ class _GameCard extends StatelessWidget {
                         if (best > 0)
                           Pill('Best $best',
                               background: TmsColors.goldSoft,
-                              foreground: const Color(0xFF7A5716)),
+                              foreground: TmsColors.clay),
                       ],
                     ),
                     const SizedBox(height: 4),

@@ -172,14 +172,14 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
               alignment: WrapAlignment.center,
               children: [
                 Pill('Again ${_counts[Rating.again]}',
-                    background: const Color(0xFFF3DFD8),
+                    background: TmsColors.goldSoft,
                     foreground: TmsColors.clay),
                 Pill('Hard ${_counts[Rating.hard]}',
                     background: TmsColors.goldSoft,
-                    foreground: const Color(0xFF7A5716)),
+                    foreground: TmsColors.clay),
                 Pill('Good ${_counts[Rating.good]}'),
                 Pill('Easy ${_counts[Rating.easy]}',
-                    background: const Color(0xFFDCEADF),
+                    background: TmsColors.greenSoft,
                     foreground: TmsColors.green),
               ],
             ),
@@ -478,12 +478,12 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
           children: [
             Row(
               children: [
-                button(Rating.again, 'Again', const Color(0xFFF3DFD8),
+                button(Rating.again, 'Again', TmsColors.goldSoft,
                     TmsColors.clay),
                 button(Rating.hard, 'Hard', TmsColors.goldSoft,
-                    const Color(0xFF7A5716)),
+                    TmsColors.clay),
                 button(Rating.good, 'Good', TmsColors.tealSoft, TmsColors.teal),
-                button(Rating.easy, 'Easy', const Color(0xFFDCEADF),
+                button(Rating.easy, 'Easy', TmsColors.greenSoft,
                     TmsColors.green),
               ],
             ),

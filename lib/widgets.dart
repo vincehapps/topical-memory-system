@@ -197,7 +197,7 @@ class StudyPanel extends StatelessWidget {
     required this.child,
     this.icon,
     this.accent = TmsColors.teal,
-    this.background = const Color(0xFFFCF9F1),
+    this.background = TmsColors.surface,
   });
 
   final String title;

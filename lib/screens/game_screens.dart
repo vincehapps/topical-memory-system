@@ -91,7 +91,7 @@ class _ResultBanner extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: correct ? const Color(0xFFDCEADF) : const Color(0xFFF3DFD8),
+        color: correct ? TmsColors.greenSoft : TmsColors.goldSoft,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Row(
@@ -449,7 +449,7 @@ class _WordChip extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
         decoration: BoxDecoration(
-          color: selected ? TmsColors.tealSoft : const Color(0xFFFCF9F1),
+          color: selected ? TmsColors.tealSoft : TmsColors.surface,
           borderRadius: BorderRadius.circular(9),
           border: Border.all(
             color: selected ? TmsColors.teal : TmsColors.line,
@@ -673,7 +673,7 @@ class _FillBlankGameScreenState extends State<FillBlankGameScreen> {
                                   style: const TextStyle(
                                     fontFamily: 'serif',
                                     fontSize: 16,
-                                    color: Color(0xFF6B4A12),
+                                    color: TmsColors.clay,
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
@@ -927,17 +927,17 @@ class _RefOption extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Color border = TmsColors.line;
-    Color bg = const Color(0xFFFCF9F1);
+    Color bg = TmsColors.surface;
     Color fg = TmsColors.ink;
     IconData? icon;
     if (state == _OptState.correct) {
       border = TmsColors.green;
-      bg = const Color(0xFFDCEADF);
+      bg = TmsColors.greenSoft;
       fg = TmsColors.green;
       icon = Icons.check_circle_rounded;
     } else if (state == _OptState.wrong) {
       border = TmsColors.clay;
-      bg = const Color(0xFFF3DFD8);
+      bg = TmsColors.goldSoft;
       fg = TmsColors.clay;
       icon = Icons.cancel_rounded;
     }

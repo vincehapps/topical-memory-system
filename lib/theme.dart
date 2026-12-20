@@ -18,6 +18,7 @@ class TmsColors {
   static const goldSoft = Color(0xFFFCE8D8);
   static const clay = Color(0xFF793400); // deep orange
   static const green = Color(0xFF1AAE39); // sticker green
+  static const greenSoft = Color(0xFFE6F4E8); // light green tint
   static const purple = Color(0xFFD6B6F6); // sticker purple
   static const pink = Color(0xFFFF64C8); // sticker pink
   static const tealAccent = Color(0xFF2A9D99); // sticker teal

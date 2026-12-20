@@ -35,12 +35,12 @@ class VerseScreen extends StatelessWidget {
                   if (mastered)
                     const Pill('Mastered',
                         icon: Icons.check_circle_rounded,
-                        background: Color(0xFFDCEADF),
+                        background: TmsColors.greenSoft,
                         foreground: TmsColors.green)
                   else if (started)
                     const Pill('In progress',
                         background: TmsColors.goldSoft,
-                        foreground: Color(0xFF7A5716))
+                        foreground: TmsColors.clay)
                   else
                     const Pill('Not started',
                         background: TmsColors.paperDeep,
@@ -91,7 +91,7 @@ class VerseScreen extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.all(18),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFFCF9F1),
+                  color: TmsColors.surface,
                   borderRadius: BorderRadius.circular(18),
                   border: Border.all(color: TmsColors.line),
                 ),
@@ -245,7 +245,7 @@ class VerseScreen extends StatelessWidget {
                       width: double.infinity,
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
-                        color: const Color(0xFFF8E9E3),
+                        color: TmsColors.goldSoft,
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: Column(
@@ -266,7 +266,7 @@ class VerseScreen extends StatelessWidget {
                             style: const TextStyle(
                               fontSize: 13.5,
                               height: 1.5,
-                              color: Color(0xFF6E3626),
+                              color: TmsColors.clay,
                             ),
                           ),
                         ],
@@ -427,13 +427,13 @@ class TopicScreen extends StatelessWidget {
                 title: 'Guard against misuse',
                 icon: Icons.warning_amber_rounded,
                 accent: TmsColors.clay,
-                background: const Color(0xFFFBF1ED),
+                background: TmsColors.goldSoft,
                 child: Text(
                   topic.caution,
                   style: const TextStyle(
                     fontSize: 14,
                     height: 1.55,
-                    color: Color(0xFF6E3626),
+                    color: TmsColors.clay,
                   ),
                 ),
               ),

@@ -97,7 +97,7 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
               margin: const EdgeInsets.only(bottom: 10),
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
-                color: const Color(0xFFFCF9F1),
+                color: TmsColors.surface,
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(color: TmsColors.line),
               ),
@@ -195,7 +195,7 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
                   fontSize: 11,
                   fontWeight: FontWeight.w800,
                   letterSpacing: 1.2,
-                  color: Color(0xFFF2C879),
+                  color: TmsColors.gold,
                 ),
               ),
               const SizedBox(height: 8),
@@ -205,7 +205,7 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
                   fontFamily: 'serif',
                   fontSize: 17,
                   height: 1.5,
-                  color: Color(0xFFF7F2E7),
+                  color: TmsColors.onPrimary,
                 ),
               ),
             ],
@@ -230,8 +230,8 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
               color: _picked!.correct
-                  ? const Color(0xFFDCEADF)
-                  : const Color(0xFFF3DFD8),
+                  ? TmsColors.greenSoft
+                  : TmsColors.goldSoft,
               borderRadius: BorderRadius.circular(16),
             ),
             child: Column(
@@ -338,13 +338,13 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
     final showCorrect = picked != null && opt.correct;
 
     Color border = TmsColors.line;
-    Color bg = const Color(0xFFFCF9F1);
+    Color bg = TmsColors.surface;
     if (showCorrect) {
       border = TmsColors.green;
-      bg = const Color(0xFFEAF3EC);
+      bg = TmsColors.greenSoft;
     } else if (isPicked) {
       border = TmsColors.clay;
-      bg = const Color(0xFFFBF1ED);
+      bg = TmsColors.goldSoft;
     }
 
     return Padding(
