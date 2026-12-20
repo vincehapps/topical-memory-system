@@ -226,7 +226,7 @@ class _HeroCard extends StatelessWidget {
                   fontFamily: 'serif',
                   fontSize: 30,
                   fontWeight: FontWeight.w700,
-                  color: TmsColors.gold,
+                  color: TmsColors.onPrimary,
                 ),
               ),
               const SizedBox(width: 8),
@@ -251,7 +251,7 @@ class _HeroCard extends StatelessWidget {
               minHeight: 7,
               backgroundColor: TmsColors.onPrimary,
 
-              color: TmsColors.gold,
+              color: TmsColors.teal,
             ),
           ),
           const SizedBox(height: 18),

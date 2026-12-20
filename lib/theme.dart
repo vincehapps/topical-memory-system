@@ -130,6 +130,8 @@ ThemeData buildTheme() {
       backgroundColor: TmsColors.surface,
       foregroundColor: TmsColors.ink,
       elevation: 0,
+      iconTheme: IconThemeData(color: TmsColors.teal),
+      actionsIconTheme: IconThemeData(color: TmsColors.teal),
       scrolledUnderElevation: 0,
       centerTitle: false,
       titleTextStyle: TextStyle(
@@ -142,6 +144,13 @@ ThemeData buildTheme() {
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: TmsColors.surface,
       indicatorColor: TmsColors.tealSoft,
+      iconTheme: WidgetStateProperty.resolveWith(
+        (states) => IconThemeData(
+          color: states.contains(WidgetState.selected)
+              ? TmsColors.teal
+              : TmsColors.inkMuted,
+        ),
+      ),
       elevation: 0,
       height: 68,
       labelTextStyle: WidgetStateProperty.resolveWith(

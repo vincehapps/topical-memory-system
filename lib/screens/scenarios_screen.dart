@@ -195,7 +195,7 @@ class _ScenarioPlayScreenState extends State<ScenarioPlayScreen> {
                   fontSize: 11,
                   fontWeight: FontWeight.w800,
                   letterSpacing: 1.2,
-                  color: TmsColors.gold,
+                  color: TmsColors.onPrimary,
                 ),
               ),
               const SizedBox(height: 8),
